@@ -6,10 +6,7 @@
   "license": "MIT",
   "author": "semsig13-tech",
   "homepage": "https://github.com/semsig13-tech/quartz-maintenance-banner",
-  "repository": {
-    "type": "git",
-    "url": "https://github.com/semsig13-tech/quartz-maintenance-banner"
-  },
+  "repository": { "type": "git", "url": "https://github.com/semsig13-tech/quartz-maintenance-banner" },
   "keywords": ["quartz", "quartz-plugin", "maintenance", "banner", "component"],
   "files": ["dist", "README.md", "LICENSE"],
   "exports": {
@@ -20,14 +17,10 @@
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",
   "sideEffects": false,
-  "scripts": {
-    "build": "tsup",
-    "typecheck": "tsc --noEmit",
-    "check": "npm run typecheck && npm run build"
-  },
+  "scripts": { "build": "tsup", "typecheck": "tsc --noEmit", "check": "npm run typecheck && npm run build" },
   "peerDependencies": { "preact": "^10.0.0" },
+  "dependencies": { "@quartz-community/types": "^1.0.0" },
   "devDependencies": {
-    "@quartz-community/types": "^1.0.0",
     "@types/node": "^22.0.0",
     "preact": "^10.28.2",
     "sass": "^1.80.0",
@@ -47,7 +40,7 @@
     "defaultOptions": {
       "enabled": true,
       "title": "Плановые сервисные работы",
-      "message": "В указанный период портал может быть временно недоступен.",
+      "message": "В ближайшее время возможны временные перебои в работе портала.",
       "timeZone": "Europe/Moscow"
     },
     "components": {
