@@ -7,13 +7,12 @@
   grid-template-columns: 2rem minmax(0, 1fr) 2rem;
   align-items: start;
   gap: 0.85rem;
-  color: var(--dark);
-  background: color-mix(in srgb, var(--secondary) 9%, var(--light));
-  border: 1px solid color-mix(in srgb, var(--secondary) 35%, var(--lightgray));
-  border-left: 4px solid var(--secondary);
+  color: var(--darkgray);
+  background: color-mix(in srgb, #33856e 10%, var(--light));
+  border: 1px solid color-mix(in srgb, #33856e 38%, var(--lightgray));
   border-radius: 0.65rem;
   box-shadow: 0 2px 8px rgb(0 0 0 / 5%);
-  font-family: inherit;
+  font-family: var(--bodyFont);
 
   &[hidden] {
     display: none !important;
@@ -25,7 +24,7 @@
     justify-content: center;
     width: 2rem;
     height: 2rem;
-    color: var(--secondary);
+    color: #33856e;
 
     svg {
       width: 1.55rem;
@@ -44,7 +43,7 @@
   .maintenance-banner__title {
     color: var(--dark);
     font-size: 0.98rem;
-    font-weight: 650;
+    font-weight: 600;
   }
 
   .maintenance-banner__message {
@@ -53,7 +52,7 @@
   }
 
   .maintenance-banner__schedule {
-    color: var(--gray);
+    color: var(--darkgray);
     font-size: 0.8rem;
     font-variant-numeric: tabular-nums;
   }
@@ -83,11 +82,11 @@
 
     &:hover {
       color: var(--dark);
-      background: color-mix(in srgb, var(--secondary) 12%, transparent);
+      background: color-mix(in srgb, #33856e 14%, var(--light));
     }
 
     &:focus-visible {
-      outline: 2px solid var(--secondary);
+      outline: 2px solid #33856e;
       outline-offset: 2px;
     }
   }
