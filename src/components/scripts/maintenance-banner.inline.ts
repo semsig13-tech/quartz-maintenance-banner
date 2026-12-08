@@ -43,7 +43,8 @@
       // Storage may be unavailable in restricted browser contexts.
     }
 
-    const active = valid && now >= start && now < end && !dismissed;
+    // Show the notice in advance; hide it only after the maintenance window ends.
+    const active = valid && now < end && !dismissed;
     banner.hidden = !active;
 
     const schedule = banner.querySelector<HTMLElement>("[data-maintenance-schedule]");
