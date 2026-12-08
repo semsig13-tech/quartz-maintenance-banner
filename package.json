@@ -1,0 +1,69 @@
+{
+  "name": "@semsig13-tech/quartz-maintenance-banner",
+  "version": "1.0.0",
+  "description": "A dismissible, scheduled service-maintenance banner component for Quartz 5.",
+  "type": "module",
+  "license": "MIT",
+  "author": "semsig13-tech",
+  "homepage": "https://github.com/semsig13-tech/quartz-maintenance-banner",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/semsig13-tech/quartz-maintenance-banner"
+  },
+  "keywords": ["quartz", "quartz-plugin", "maintenance", "banner", "component"],
+  "files": ["dist", "README.md", "LICENSE"],
+  "exports": {
+    ".": { "types": "./dist/index.d.ts", "import": "./dist/index.js" },
+    "./components": { "types": "./dist/components/index.d.ts", "import": "./dist/components/index.js" },
+    "./package.json": "./package.json"
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "sideEffects": false,
+  "scripts": {
+    "build": "tsup",
+    "typecheck": "tsc --noEmit",
+    "check": "npm run typecheck && npm run build"
+  },
+  "peerDependencies": { "preact": "^10.0.0" },
+  "devDependencies": {
+    "@quartz-community/types": "^1.0.0",
+    "@types/node": "^22.0.0",
+    "preact": "^10.28.2",
+    "sass": "^1.80.0",
+    "tsup": "^8.3.0",
+    "typescript": "^5.7.0"
+  },
+  "engines": { "node": ">=20", "npm": ">=10" },
+  "quartz": {
+    "name": "maintenance-banner",
+    "displayName": "Maintenance Banner",
+    "category": "component",
+    "version": "1.0.0",
+    "quartzVersion": ">=5.0.0",
+    "dependencies": [],
+    "defaultOrder": 5,
+    "defaultEnabled": true,
+    "defaultOptions": {
+      "enabled": true,
+      "title": "Плановые сервисные работы",
+      "message": "В указанный период портал может быть временно недоступен.",
+      "timeZone": "Europe/Moscow"
+    },
+    "components": {
+      "MaintenanceBanner": {
+        "displayName": "Maintenance Banner",
+        "defaultPosition": "header",
+        "defaultPriority": 1
+      }
+    },
+    "optionSchema": {
+      "enabled": { "type": "boolean" },
+      "title": { "type": "string" },
+      "message": { "type": "string" },
+      "start": { "type": "string" },
+      "end": { "type": "string" },
+      "timeZone": { "type": "string" }
+    }
+  }
+}
