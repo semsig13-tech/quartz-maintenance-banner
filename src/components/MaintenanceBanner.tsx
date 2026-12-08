@@ -21,7 +21,7 @@ export interface MaintenanceBannerOptions {
 
 const DEFAULT_TITLE = "Плановые сервисные работы";
 const DEFAULT_MESSAGE =
-  "В указанный период портал может быть временно недоступен.";
+  "В ближайшее время возможны временные перебои в работе портала.";
 
 export default ((opts?: MaintenanceBannerOptions) => {
   const options = {
